@@ -1,5 +1,20 @@
-suba
-suganya
-kannan 
-sharanya
-sanjay
+===============================================================
+              COLLEGE STUDENT MANAGEMENT SYSTEM
+                       STUDENT RECORDS
+===============================================================
+
+Student ID   Student Name       Age    Department
+---------------------------------------------------------------
+STU001       Kavin Kumar        20     BCA
+STU002       Priya Sharma       19     B.Sc Computer Science
+STU003       Arun Raj           21     B.Com
+STU004       Divya Sri          20     BBA
+STU005       Nithish Kumar      19     B.Sc Mathematics
+---------------------------------------------------------------
+
+Total Students : 5
+Academic Year  : 2026-2027
+
+===============================================================
+                       END OF RECORDS
+===============================================================
